@@ -115,14 +115,14 @@ url = "/about/作者团队/#zed-lee"
 #### 链接
 
 ```markdown
-这是一条链接：[bilibili](https://www.bilibili.com/ "这是title，鼠标悬停在链接时会显示，注意连接开头必须写清除协议，也就是https://")
+这是一条链接：[bilibili](https://www.bilibili.com/ "这是title，鼠标悬停在链接时会显示，注意连接开头必须写清楚协议，也就是https://")
 
 这是一条相对链接：[博拉迪亚](/lore/westnor/博拉迪亚 "这是title")
 ```
 
 {{< collapse summary="点击查看效果" >}}
 
-这是一条链接：[bilibili](https://www.bilibili.com/ "这是alt，鼠标悬停在链接时会显示，注意连接开头必须写清除协议，也就是https://")
+这是一条链接：[bilibili](https://www.bilibili.com/ "这是alt，鼠标悬停在链接时会显示，注意连接开头必须写清楚协议，也就是https://")
 
 这是一条相对链接：[博拉迪亚](/gog/lore/westnor/博拉迪亚 "这是alt")
 
