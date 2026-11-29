@@ -1,18 +1,18 @@
 +++
-date = '2026-10-17T23:51:39+08:00'
+title = "神祇名录"
+date = 2026-10-17T23:51:39.000+08:00
 draft = false
-title = '神祇名录'
-tags = ['神明', '赐福']
+tags = [ "神明", "赐福" ]
 ShowToc = true
-author = [
-  { name = "Zed Lee", url = "about/作者团队/#zed-lee" }
-]
-summary = ''
 ShowBreadCrumbs = true
+
+[[author]]
+name = "Zed Lee"
+url = "about/作者团队/#zed-lee"
+
 [cover]
-image = ''
-alt = ''
-source = ''
+hiddenInList = false
+hiddenInSingle = false
 +++
 
 | 神明               | 权柄                                                         | 状态                     | 属地              |
@@ -26,7 +26,6 @@ source = ''
 | **荷夫荷埃克俄萨** | 虚妄                                                         | **存活**                 | 神山·卡塞德勒     |
 | **衍**             | 逻辑                                                         | **存活**                 | 神山              |
 | **弗拉德戈德**     | 复仇                                                         | 陨落                     | 古国海尔德        |
-| **邦德沃特**       | 契约                                                         | 陨落                     | 古国海尔德        |
 | **赫尔登**         | 团结                                                         | 陨落                     | 古国海尔德        |
 | **希芙艾洛托斯**   | 转化与平衡 幻觉与梦境                                        | *未知*                   | 天之原 地之国     |
 | **伊瑞昂**         | 支配                                                         | 存活                     | 优玛              |
