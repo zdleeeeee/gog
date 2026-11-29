@@ -48,7 +48,7 @@ theme = 'ZedPaper'
 [menu]
   [[menu.main]]
     identifier = "home"
-    name = "导览"
+    name = "主页"
     url = "./"
     weight = 1
 
