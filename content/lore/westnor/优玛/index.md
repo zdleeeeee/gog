@@ -10,6 +10,10 @@ ShowBreadCrumbs = true
 name = "候人猗兮"
 url = "/about/作者团队/#候人猗兮"
 
+[[author]]
+name = "Zed Lee"
+url = "/about/作者团队/#zed-lee"
+
 [cover]
 image = "/lore/westnor/优玛/Fish-Man.jpg"
 hiddenInList = false
