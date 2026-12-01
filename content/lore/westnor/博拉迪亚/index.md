@@ -10,6 +10,10 @@ ShowBreadCrumbs = true
 name = "我能在患有健忘症的情况下"
 url = "/about/作者团队/#我能在患有健忘症的情况下"
 
+[[author]]
+name = "Zed Lee"
+url = "/about/作者团队/#zed-lee"
+
 [cover]
 image = "/lore/westnor/博拉迪亚/bacus.jpg"
 hiddenInList = false
@@ -63,6 +67,8 @@ hiddenInSingle = true
 ### 巴克斯 狂欢之神
 
 ![](bacus.jpg "巴克斯 狂欢之神")
+
+> 狂欢取材自“酒神精神”
 
 巴克斯（Bacchus）被视为诗与酒之神。本体是某种螽斯，自我性别认知为无性/双性，两对手一对用来弹鲁特琴一对用来弹里拉琴（都当神了要那么多手干什么那当然是可以同时弹两把琴了），很吵，被祂赐福的人类说不定也能长出两对手但是感觉好猎奇啊还是别了。。。
 
